@@ -20,22 +20,22 @@ Ps 13, 6
 "A ja zaufałem Twemu miłosierdziu; niech się cieszy me serce z Twojej pomocy."
 
 Ps 15
-"Kto będzie przebywał w Twym przybytku, Panie, kto zamieszka na Twojej świętej górze? Ten, który postępuje bez skazy, działa sprawiedliwie, a mówi prawdę w swoim sercu i nie rzuca oszczerstw swym językiem; ten, który nie czyni bliźniemu nic złego i nie ubliża swemu sąsiadowi; kto złoczyńcę uważa za godnego wzgardy, a szanuje tych, co się boją Pana; ten, kto dotrzymuje przysięgi, choćby z uszczerbkiem dla siebie; ten, kto nie daje swoich pieniędzy na lichwę i nie da się przekupić przeciw niewinnemu. Kto tak postępuje, nigdy się nie zachwieje.
+"Kto będzie przebywał w Twym przybytku, Panie, kto zamieszka na Twojej świętej górze? Ten, który postępuje bez skazy, działa sprawiedliwie, a mówi prawdę w swoim sercu i nie rzuca oszczerstw swym językiem; ten, który nie czyni bliźniemu nic złego i nie ubliża swemu sąsiadowi; kto złoczyńcę uważa za godnego wzgardy, a szanuje tych, co się boją Pana; ten, kto dotrzymuje przysięgi, choćby z uszczerbkiem dla siebie; ten, kto nie daje swoich pieniędzy na lichwę i nie da się przekupić przeciw niewinnemu. Kto tak postępuje, nigdy się nie zachwieje."
 
 Ps 16, 5
 "Pan jest przeznaczonym mi działem i kielichem moim: To właśnie ty mój los zabezpieczasz."
 
 Dz 17, 27b-28b
-"Bo w rzeczywistości jest On niedaleko od każdego z nas. W Nim bowiem żyjemy, poruszamy się i jesteśmy"
+"Bo w rzeczywistości jest On niedaleko od każdego z nas. W Nim bowiem żyjemy, poruszamy się i jesteśmy."
 
-Ps 17,8 
-"Strzeż mnie jak źrenicy oka; w cieniu Twych skrzydeł mnie ukryj"
+Ps 17, 8 
+"Strzeż mnie jak źrenicy oka; w cieniu Twych skrzydeł mnie ukryj."
 
 Ps 18, 31b
 "On tarczą dla wszystkich, którzy do Niego się chronią."
 
 Dz 20, 24
-"Lecz ja zgoła nie cenię sobie życia, bylebym tylko dokończył biegu i posługiwania, które orzymałem od Pana Jezusa: bylebym dał świadectwo o Ewangelii łaski Bożej."
+"Lecz ja zgoła nie cenię sobie życia, bylebym tylko dokończył biegu i posługiwania, które otrzymałem od Pana Jezusa: bylebym dał świadectwo o Ewangelii łaski Bożej."
 
 Ps 20, 5
 "Niech ci udzieli, czego w sercu pragniesz, i wypełni każdy twój zamysł."
@@ -92,7 +92,7 @@ Mt 26, 39b
 "Ojcze mój, jeśli to możliwe, niech Mnie ominie ten kielich. Wszakże nie jak Ja chcę, ale jak Ty niech się stanie."
 
 Mt 26, 42b
-"Ojcze mój, jeśli nie może ominąć Mnie ten kielich i muszę go wypić, niech się stanie wola Twoja!
+"Ojcze mój, jeśli nie może ominąć Mnie ten kielich i muszę go wypić, niech się stanie wola Twoja!"
 
 Ps 55, 23
 "Przerzuć swą troskę na Pana, a On cię podtrzyma; nie dopuści nigdy, by miał się zachwiać sprawiedliwy."
@@ -157,7 +157,7 @@ Ps 103, 3-4
 Ps 108, 13
 "Przyjdź nam z pomocą przeciw nieprzyjacielowi, bo ludzkie ocalenie jest zawodne."
 
-J 13, 14-15
+J 13, 34-35
 "Przykazanie nowe daję wam, abyście się wzajemnie miłowali, tak jak ja was umiłowałem; żebyście i wy tak się miłowali wzajemnie. Po tym wszystkim poznają, że jesteście uczniami moimi, jeśli będziecie się wzajemnie miłowali."
 
 Ps 109, 21-22
@@ -211,7 +211,7 @@ Ps 138, 7a
 Ps 139, 23-24
 "Wybadaj mnie, Boże, i poznaj me serce; doświadcz mnie i poznaj moje troski, i zobacz, czy nie podążam drogą nieprawości, a prowadź mnie drogą odwieczną!"
 
-1 Kor 24
+1 Kor 9, 24
 "Czyż nie wiecie, że gdy zawodnicy biegną na stadionie, wszyscy wprawdzie biegną, lecz jeden tylko otrzymuje nagrodę? Przeto tak biegnijcie, abyście ją otrzymali."
 
 Ps 147, 3
@@ -245,7 +245,7 @@ Ps 41, 5
 "O Panie, zmiłuj się nade mną; uzdrów mnie, bo zgrzeszyłem przeciw Tobie!"
 
 1 Tm 6, 6-7
-"Wielkim zaś zyskiem jest pobożność w połączeniu z poprzestawaniem na tym, co się ma. Nic bowiem nie przynieśliśmy na ten świat; nic też nie możeny z niego wynieść."
+"Wielkim zaś zyskiem jest pobożność w połączeniu z poprzestawaniem na tym, co się ma. Nic bowiem nie przynieśliśmy na ten świat; nic też nie możemy z niego wynieść."
 
 Ps 49, 21
 "Człowiek, co w dostatku żyje, ale się nie zastanawia, przyrównany jest do bydląt, które giną."
@@ -275,7 +275,7 @@ Jk 1, 22-24
 "Wprowadzajcie zaś słowo w czyn, a nie bądźcie tylko słuchaczami oszukującymi samych siebie. Jeżeli bowiem ktoś przysłuchuje się słowu, a nie wypełnia go, podobny jest do męża oglądającego w lustrze swe naturalne odbicie. Bo przyjrzał się sobie, odszedł i zaraz zapomniał, jakim był."
 
 Jk 2, 18b
-"Pokaż mi wiarę swoją wiarę bez uczynków, to ja ci pokażę wiarę na podstawie moich uczynków."
+"Pokaż mi wiarę swoją bez uczynków, to ja ci pokażę wiarę na podstawie moich uczynków."
 
 1 P 2, 1-3
 "Odrzuciwszy więc wszelkie zło, wszelki podstęp i udawanie, zazdrość i wszelkie obmowy, jak niedawno narodzone niemowlęta pragnijcie duchowego, nie sfałszowanego mleka, abyście dzięki niemu wzrastali ku zbawieniu - jeżeli tylko zasmakowaliście, że dobry jest Pan."
@@ -395,7 +395,7 @@ Rz 14, 13
 "Przestańmy więc wyrokować jedni o drugich. A raczej tak osądźcie, by nie dawać bratu sposobności do upadku lub zgorszenia." 
 
 1 Kor 4, 3-5
-"Mnie zaś najmniej zależy na tym, czy będę osądzony przez was czy przez jakikolwiek trybunał ludzki. Co więcej, nawet sam siebie nie sądze. Sumienie nie wyrzuca mi wprawdzie niczego, ale to mnie jeszcze nie sprawiedliwia. Pan jest moim sędzią. Przeto nie sądźcie przedwcześnie, dopóki nie przyjdzie Pan, który rozjaśni to, co w ciemnościach ukryte, i ujawni zamysły serc. Wtedy każdy otrzyma od Boga pochwałę."
+"Mnie zaś najmniej zależy na tym, czy będę osądzony przez was czy przez jakikolwiek trybunał ludzki. Co więcej, nawet sam siebie nie sądzę. Sumienie nie wyrzuca mi wprawdzie niczego, ale to mnie jeszcze nie sprawiedliwia. Pan jest moim sędzią. Przeto nie sądźcie przedwcześnie, dopóki nie przyjdzie Pan, który rozjaśni to, co w ciemnościach ukryte, i ujawni zamysły serc. Wtedy każdy otrzyma od Boga pochwałę."
 
 Ps 80, 8
 "Boże Zastępów, odnów nas i rozjaśnij swe oblicze, abyśmy doznali zbawienia."
@@ -530,10 +530,10 @@ J 14, 14
 "O cokolwiek prosić Mnie będziecie w imię moje, Ja to spełnię."
 
 J 14, 27
-"Pokój zostawiam wam, pokój mój daje wam. Nie tak jak daje świat, Ja wam daję. Niech się nie trwoży serce wasze ani się lęka."
+"Pokój zostawiam wam, pokój mój daję wam. Nie tak jak daje świat, Ja wam daję. Niech się nie trwoży serce wasze ani się lęka."
 
 Rz 7, 18b-19
-"Latwo przychodzi mi chcieć tego, co dobre, ale wykonać - nie. Nie czynię bowiem dobra, którego chcę, ale czynię właśnie zło, którego nie chcę."
+"Łatwo przychodzi mi chcieć tego, co dobre, ale wykonać - nie. Nie czynię bowiem dobra, którego chcę, ale czynię właśnie zło, którego nie chcę."
 
 Ps 102, 2-3a
 "Panie, wysłuchaj modlitwy mojej, a wołanie moje niech do Ciebie dojdzie! Nie kryj przede mną swego oblicza w dniu utrapienia mojego!"
@@ -648,7 +648,7 @@ Rz 12, 3b
 "Niech nikt nie ma o sobie wyższego mniemania, niż należy, lecz niech sądzi o sobie trzeźwo."
 
 Ps 51, 14
-"Przywróć mi radość z Twojego zbawienia i wzmocnij mnie duchess ochoczym!"
+"Przywróć mi radość z Twojego zbawienia i wzmocnij mnie duchem ochoczym!"
 
 2 Kor 4, 5
 "Nie głosimy bowiem siebie samych, lecz Chrystusa Jezusa jako Pana, a nas - jako sługi wasze przez Jezusa."
@@ -699,7 +699,7 @@ Mt 5, 16
 "Tak niech wasze światło jaśnieje przed ludźmi, aby widzieli wasze dobre uczynki i chwalili Ojca waszego, który jest w niebie."
 
 Rz 8, 18
-"Sądze bowiem, że cierpień teraźniejszych nie można stawiać na równi z chwałą, która ma się w nas objawić."
+"Sądzę bowiem, że cierpień teraźniejszych nie można stawiać na równi z chwałą, która ma się w nas objawić."
 
 Rz 12, 21
 "Nie daj się zwyciężyć złu, ale zło dobrem zwyciężaj."

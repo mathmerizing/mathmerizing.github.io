@@ -102,6 +102,66 @@
 					float: left;
 					margin-right: 10px;
 				}
+
+				.prev-work {
+					text-align: left;
+					margin-top: 8px;
+					padding: 10px 14px;
+					background-color: #f6fbf6;
+					border-left: 3px solid #B2CAB3;
+					border-radius: 0 6px 6px 0;
+				}
+				.prev-work-title {
+					font-size: 0.78rem;
+					font-weight: 600;
+					text-transform: uppercase;
+					letter-spacing: 0.05em;
+					color: #4f774f;
+					margin-bottom: 6px;
+				}
+				.prev-work-list {
+					list-style: none;
+					padding: 0;
+					margin: 0;
+				}
+				.prev-work-list li {
+					display: flex;
+					justify-content: space-between;
+					align-items: baseline;
+					flex-wrap: wrap;
+					gap: 4px 12px;
+					padding: 6px 0;
+					font-size: 0.94rem;
+				}
+				.prev-work-list li:first-child {
+					padding-top: 0;
+				}
+				.prev-work-list li:last-child {
+					padding-bottom: 0;
+				}
+				.prev-work-list li + li {
+					border-top: 1px solid #e3efe3;
+				}
+				.prev-work-role {
+					display: inline-flex;
+					align-items: center;
+					gap: 8px;
+					font-weight: 500;
+					color: #212529;
+				}
+				.prev-work-role:before {
+					content: '';
+					width: 6px;
+					height: 6px;
+					border-radius: 50%;
+					background-color: #228B22;
+					flex-shrink: 0;
+				}
+				.prev-work-dates {
+					font-size: 0.85rem;
+					color: #6c757d;
+					white-space: nowrap;
+				}
 		</style>
 	</head>
 	<body>
@@ -232,7 +292,7 @@
 	<hr style="width:40%;">
 	<ul class="list-group" style="width:40%;margin: auto">
 		<li class="list-group-item" style="background-color: #f2ffe5">
-			Denis Khimin, Julian Roth, Alexander Henkes, Thomas Wick. 2024. <b>Optimal control of partial differential equations in PyTorch using automatic differentiation and neural network surrogates.</b> arXiv: <a href="https://doi.org/10.48550/arXiv.2408.12404"> https://doi.org/10.48550/arXiv.2408.12404 </a>. Code: <a href="https://github.com/Denis-Khimin/OptimalControlPDEAutoDiff"> https://github.com/Denis-Khimin/OptimalControlPDEAutoDiff </a>
+			Denis Khimin, Julian Roth, Alexander Henkes, Thomas Wick. 2026. <b>Optimal Control of Partial Differential Equations in PyTorch Using Automatic Differentiation and Neural Network Surrogates.</b> <i>ZAMM - Journal of Applied Mathematics and Mechanics, Vol. 106, Issue 12, 2026, e70651</i>. Journal: <a href="https://doi.org/10.1002/zamm.70651"> https://doi.org/10.1002/zamm.70651 </a>. arXiv: <a href="https://doi.org/10.48550/arXiv.2408.12404"> https://doi.org/10.48550/arXiv.2408.12404 </a>. Code: <a href="https://github.com/Denis-Khimin/OptimalControlPDEAutoDiff"> https://github.com/Denis-Khimin/OptimalControlPDEAutoDiff </a>
 		</li>
 		<li class="list-group-item" style="background-color: #f2ffe5">
 			Robin Schmöcker, Alexander Henkes, Julian Roth, Thomas Wick. 2024. <b>Generalization capabilities of MeshGraphNets to unseen geometries for fluid dynamics.</b> arXiv: <a href="https://doi.org/10.48550/arXiv.2408.06101"> https://doi.org/10.48550/arXiv.2408.06101 </a>. Code: <a href="https://github.com/codebro634/modulus"> https://github.com/codebro634/modulus </a>
@@ -286,7 +346,20 @@
 						<a class="float-left" style="color:#228B22">Software Engineer</a>
 						<a class="float-right" style="color:#228B22">now</a>
 						<br>
-						<p style="text-align:justify;">Software Engineer at Google in Warsaw, Poland. Working on Document AI.</p>
+						<p class="mb-2" style="text-align:justify;">Software Engineer at Google in Warsaw, Poland. Currently working on <a href="https://ai.google/gemini-for-science/">AI4Science</a></b>.</p>
+						<div class="prev-work">
+							<div class="prev-work-title">Previously worked on</div>
+							<ul class="prev-work-list">
+								<li>
+									<span class="prev-work-role"><a href="https://cloud.google.com/gemini">Gemini Enterprise</a></span>
+									<span class="prev-work-dates">March 2026 &ndash; September 2026</span>
+								</li>
+								<li>
+									<span class="prev-work-role"><a href="https://cloud.google.com/document-ai">Document AI</a></span>
+									<span class="prev-work-dates">September 2024 &ndash; February 2026</span>
+								</li>
+							</ul>
+						</div>
 					</li>
 					<li>
 						<a href="https://www.uni-hannover.de/en/">
